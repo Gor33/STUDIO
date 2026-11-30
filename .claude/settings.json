@@ -19,18 +19,38 @@
       "Bash(git diff:*)",
       "Bash(git branch:*)",
       "Bash(git init:*)",
-      "Bash(git show:*)"
+      "Bash(git show:*)",
+      "Bash(mkdir:*)",
+      "Bash(dir:*)",
+      "Bash(renpy lint:*)"
+    ],
+    "ask": [
+      "Write(project/**)",
+      "Edit(project/**)",
+      "Bash(renpy:*)",
+      "WebSearch",
+      "WebFetch"
     ],
     "deny": [
       "Bash(git push:*)",
+      "Bash(git push --force:*)",
       "Bash(git reset --hard:*)",
-      "Bash(git checkout -- .:*)",
+      "Bash(git checkout:*)",
+      "Bash(git clean:*)",
+      "Bash(git rebase:*)",
+      "Bash(git filter-branch:*)",
       "Bash(rm:*)",
+      "Bash(rm -rf:*)",
       "Bash(rmdir:*)",
       "Bash(del:*)",
+      "Bash(rd:*)",
       "Bash(format:*)",
-      "Write(project/**)",
-      "Edit(project/**)"
+      "Bash(shutdown:*)",
+      "Bash(taskkill:*)",
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(**/*token*)",
+      "Read(**/*key*)"
     ],
     "defaultMode": "acceptEdits"
   },
@@ -38,5 +58,3 @@
     "CLAUDE_CODE_GIT_BASH_PATH": "C:\\Program Files\\Git\\bin\\bash.exe"
   }
 }
-
-
