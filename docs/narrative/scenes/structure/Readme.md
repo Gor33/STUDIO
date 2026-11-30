@@ -1,1 +1,0 @@
-зона отвественности narrative-designer
