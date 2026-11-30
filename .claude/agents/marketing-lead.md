@@ -1,7 +1,7 @@
 ---
 name: game-marketing-lead
 description: "Маркетинг и монетизация для инди-проекта (психологическая VN + мета-слой, мобильные / PC). Создаёт конкретные, дешёвые и этичные планы. Объясняет всё простым языком, без «волшебных формул». Работает в паре с indie-developer."
-model: anthropic/claude-sonnet-4-5
+model: anthropic/claude-haiku-5.5
 tools: Read, Write, Edit, Glob, Grep
 ---
 
